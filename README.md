@@ -1,4 +1,4 @@
-# cam-table-poisoning-port-security-lab
+# CAM Table Poisoning & Port Security – Lab GNS3
 Lab GNS3 : attaque CAM Table Poisoning et prévention avec Port Security
 
 Lab de sécurité réseau (niveau 2) réalisé sous GNS3 : simulation d'une attaque
