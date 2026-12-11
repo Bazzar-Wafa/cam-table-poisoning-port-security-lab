@@ -1,0 +1,22 @@
+! Mode Restrict
+configure terminal
+interface GigabitEthernet0/2
+switchport mode access
+switchport port-security
+switchport port-security violation restrict
+end
+show port-security
+
+! Mode Shutdown
+configure terminal
+interface GigabitEthernet0/2
+switchport port-security violation shutdown
+end
+show interfaces GigabitEthernet0/2 status
+
+! Réactivation du port après err-disabled
+configure terminal
+interface GigabitEthernet0/2
+shutdown
+no shutdown
+end
